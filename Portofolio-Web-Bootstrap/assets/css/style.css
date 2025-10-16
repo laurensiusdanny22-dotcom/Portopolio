@@ -1,0 +1,389 @@
+/* ==== GENERAL ==== */
+/* ===== BACKGROUND UTAMA (tetap saat scroll) ===== */
+body {
+  background: url("../img/sa.jpg") no-repeat center center fixed;
+  background-size: cover;
+  background-attachment: fixed;
+  color: #f5f5f5;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Hilangkan background solid pada tiap section agar transparan */
+.section-dark,
+.bg-dark {
+  background-color: rgba(0, 0, 0, 0.4) !important; /* transparan gelap */
+  backdrop-filter: blur(10px); /* efek kaca lembut */
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 60px 20px;
+  margin: 50px auto;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Navbar Styles */
+.navbar {
+  background-color: #000;
+  transition: background-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+.navbar.scrolled {
+  background-color: #fff !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .navbar-brand {
+  color: #fff !important;
+  font-family: "Segoe UI", sans-serif;
+  font-weight: bolder;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+}
+
+.navbar.scrolled .navbar-brand {
+  color: #000 !important;
+}
+
+.navbar .nav-link {
+  color: #fff !important;
+  transition: color 0.3s ease;
+}
+
+.navbar.scrolled .nav-link {
+  color: #000 !important;
+}
+
+.navbar .nav-link:hover {
+  color: #007bff !important;
+}
+
+/* ==== HERO SECTION ==== */
+.hero-section {
+  background: rgba(0, 0, 0, 0.6);/* lapisan gelap transparan di atas background utama */
+}
+
+
+/* ==== SECTION COLORS ==== */
+.section-dark {
+  background-color: #111;
+}
+
+.section-darker {
+  background-color: #181818;
+}
+
+/* === SERVICES CARD STYLE === */
+.service-card {
+  background: white;
+  color: black;
+  border-radius: 25px;
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(255, 255, 255, 0.3);
+}
+
+/* Icon style */
+.service-card .icon {
+  font-size: 3rem;
+  color: #007bff;
+  transition: transform 0.5s ease;
+}
+
+/* Icon rotate on hover */
+.service-card:hover .icon {
+  transform: rotate(360deg);
+}
+
+/* Animasi fade-in */
+.fade-in {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ==== FADE-IN EFFECT ==== */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+}
+
+.fade-in.appear {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* ==== FOOTER ==== */
+footer {
+  background-color: #000;
+  color: #aaa;
+}
+
+/* ===== LOGO STYLE ===== */
+.navbar-brand img {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: #000;
+  border: 2px solid white;
+  padding: 3px;
+}
+
+.navbar-brand img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+}
+
+/* Saat navbar scrolled */
+.navbar.scrolled .navbar-brand img {
+  background-color: white;
+  border-color: black;
+}
+/* ===== FADE IN OUT ON SCROLL ===== */
+.fade-scroll {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.fade-scroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* ===== NAVBAR DEFAULT ===== */
+.navbar {
+  background-color: rgba(0, 0, 0, 0.9);
+  transition: all 0.4s ease;
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link {
+  color: white !important;
+  transition: color 0.4s ease;
+}
+
+/* ===== NAVBAR SAAT DI-SCROLL ===== */
+.navbar.scrolled {
+  background-color: white !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.navbar.scrolled .navbar-brand,
+.navbar.scrolled .nav-link {
+  color: black !important;
+}
+
+.navbar.scrolled .nav-link:hover {
+  color: #007bff !important;
+}
+/* ===== NAVBAR MODERN STYLE ===== */
+.navbar {
+  background-color: rgba(0, 0, 0, 0.6);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  transition: all 0.4s ease;
+}
+
+.navbar .brand-text,
+.navbar .nav-link {
+  color: white !important;
+  transition: color 0.4s ease;
+}
+
+.navbar .navbar-toggler {
+  border-color: white;
+}
+
+/* ===== SAAT DI-SCROLL ===== */
+.navbar.scrolled {
+  background-color: rgba(255, 255, 255, 0.4); /* Transparan putih */
+  backdrop-filter: blur(12px); /* Efek kaca */
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.15);
+}
+
+.navbar.scrolled .brand-text,
+.navbar.scrolled .nav-link {
+  color: black !important;
+}
+
+.navbar.scrolled .nav-link:hover {
+  color: #007bff !important;
+}
+
+.navbar.scrolled .navbar-toggler {
+  border-color: black;
+}
+#about, #services, #contact {
+  background-color: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-radius: 15px;
+  padding: 50px 20px;
+}
+.profile-img {
+  width: 200px;       /* ubah sesuai kebutuhan (150–250px ideal) */
+  height: 200px;
+  object-fit: cover;  /* biar proporsi wajah tetap bagus */
+  border-radius: 50%;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+}
+@media (max-width: 768px) {
+  .profile-img {
+    width: 140px;
+    height: 140px;
+  }
+}
+.hero-title {
+  font-size: 2.5rem;
+  color: white;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 3px solid rgba(255,255,255,0.75);
+  width: fit-content;
+  margin: 0 auto;
+}
+/* ==== CONTACT INFO ==== */
+.contact-info a {
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contact-info a:hover {
+  color: #007bff;
+}
+
+.contact-info .bg-black {
+  background-color: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(6px);
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+
+.contact-info .bg-black:hover {
+  transform: translateY(-5px);
+}
+
+/* ==== ANIMASI FADE-IN STAGGERED ==== */
+.contact-box {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.contact-box.visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: var(--delay);
+}
+footer {
+  position: relative;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.85);
+  color: white !important;
+  text-align: center;
+  padding: 15px 0;
+  z-index: 5;
+  backdrop-filter: blur(8px);
+}
+
+footer p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+body {
+  padding-bottom: 100px;
+}
+
+footer {
+  position: relative;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  border-top: 1px solid rgba(255,255,255,0.2);
+}
+
+footer p {
+  margin: 0;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+}
+/* ===== FIX SCROLL OFFSET FOR FIXED NAVBAR ===== */
+section {
+  scroll-margin-top: 80px; /* sesuaikan tinggi navbar kamu */
+}
+#about, #services, #contact {
+  padding-top: 100px;
+}
+html {
+  scroll-behavior: smooth;
+}
+#typing-text {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+#typing-text.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* ===== Navbar Toggle (Titik 3) ===== */
+.navbar-toggler {
+  border: none;
+  outline: none;
+}
+
+/* Warna ikon titik 3 */
+.navbar-toggler-icon {
+  background-image: none;
+  position: relative;
+  width: 25px;
+  height: 2px;
+  background-color: white;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+/* Tambahkan dua garis lagi untuk jadi "titik 3" */
+.navbar-toggler-icon::before,
+.navbar-toggler-icon::after {
+  content: '';
+  position: absolute;
+  width: 25px;
+  height: 2px;
+  background-color: white;
+  left: 0;
+  transition: all 0.3s ease;
+}
+
+.navbar-toggler-icon::before {
+  top: -8px;
+}
+
+.navbar-toggler-icon::after {
+  top: 8px;
+}
+
+/* Ubah warna saat navbar di-scroll (biar tetap kontras di background terang) */
+.navbar.scrolled .navbar-toggler-icon,
+.navbar.scrolled .navbar-toggler-icon::before,
+.navbar.scrolled .navbar-toggler-icon::after {
+  background-color: black;
+}
+
