@@ -393,3 +393,146 @@ html {
   padding: 15px;
   box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
 }
+
+/* Tambahan untuk form kontak */
+.contact-section form {
+  background: rgba(0, 0, 0, 0.6) !important;
+  backdrop-filter: blur(8px);
+}
+
+.contact-section .form-control {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+.contact-section .form-control:focus {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: #007bff;
+  color: white;
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.contact-section label {
+  font-weight: 500;
+}
+
+/* Alert styling */
+.alert {
+  border-radius: 10px;
+  border: none;
+} 
+
+.contact-section {
+  padding: 60px 0;
+}
+
+.contact-section label {
+  font-weight: bold;
+  color: #ccc;
+}
+
+.contact-section .form-control {
+  background-color: #222;
+  border: 1px solid #444;
+  color: white;
+}
+
+.contact-section .form-control:focus {
+  background-color: #333;
+  border-color: #007bff;
+  box-shadow: none;
+}
+
+.contact-section .btn-primary {
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+.contact-section .btn-outline-light {
+  border-radius: 30px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.contact-section .btn-outline-light:hover {
+  background-color: #007bff;
+  color: white;
+}
+.social-buttons a {
+  margin: 0 10px; /* tambahkan jarak antar tombol */
+  min-width: 140px; /* biar proporsional */
+  border-radius: 30px;
+  text-align: center;
+}
+
+.social-buttons {
+  flex-wrap: wrap; /* tombol otomatis turun di HP */
+}
+/* ===== HERO SECTION ===== */
+.hero-section {
+  background: url("assets/img/sa.jpg") no-repeat center center/cover;
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+/* Efek teks */
+#typing-text {
+  font-size: 2.5rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 3px solid #fff;
+  width: 0;
+  animation: typing 4s steps(30, end) forwards, blink 0.75s step-end infinite;
+}
+
+/* Animasi mengetik */
+@keyframes typing {
+  from { width: 0; }
+  to { width: 22ch; } /* jumlah karakter dari teks */
+}
+
+/* Animasi kursor berkedip */
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+/* Tombol di bawah teks */
+.btn-primary {
+  background-color: #007bff;
+  border: none;
+  padding: 10px 20px;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+}
+
+/* SVG gelombang bawah */
+.custom-shape-divider-bottom-hero {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.custom-shape-divider-bottom-hero svg {
+  position: relative;
+  display: block;
+  width: calc(100% + 1.3px);
+  height: 80px;
+}
+
+.custom-shape-divider-bottom-hero .shape-fill {
+  fill: #ffffff;
+}
